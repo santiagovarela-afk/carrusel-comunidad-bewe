@@ -1,0 +1,6 @@
+Deja aqui los ELEMENTOS/ASSETS del proyecto, ya organizados:
+- logos/       logotipos (png/svg)
+- imagenes/    fotos, fondos, mockups
+- videos/      clips, b-rolls
+- audio/       musica, voces, sfx
+- tipografias/ fuentes (.ttf/.otf) si son especiales
